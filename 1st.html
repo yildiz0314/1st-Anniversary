@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary 💕</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #ffccd5, #ffb3c6);
+      color: #a40038;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #ff4d6d;
+      color: white;
+      padding: 25px;
+      font-size: 2em;
+      font-weight: bold;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    section {
+      margin: 40px auto;
+      max-width: 800px;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      color: #d10047;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 15px;
+    }
+
+    .love-letter {
+      font-size: 1.15em;
+      line-height: 1.8em;
+      text-align: left;
+      color: #a40038;
+      margin-top: 20px;
+    }
+
+    footer {
+      background-color: #ff4d6d;
+      color: white;
+      padding: 15px;
+      font-size: 1em;
+      margin-top: 50px;
+    }
+
+    /* Floating hearts animation */
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      color: #ff4d6d;
+      font-size: 20px;
+      animation: float 6s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-100vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    /* Surprise section */
+    .surprise-container {
+      margin-top: 30px;
+    }
+
+    button {
+      background-color: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background-color: #e0004d;
+      transform: scale(1.05);
+    }
+
+    .surprise-message {
+      display: none;
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #d10047;
+      margin-top: 25px;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      text-shadow: 0 0 10px rgba(255, 77, 109, 0.7);
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Happy 1st Year Anniversary, Baby Ali ❤️
+  </header>
+
+  <section>
+    <img src="us.jpg" alt="Our Special Memory" />
+
+    <h2>Happy 1st Anniversary, Ali! 💌</h2>
+    <p class="love-letter">
+      My dearest Ali,<br><br>
+      Happy First Anniversary, Ali!
+Thank you for all the love and effort you’ve given me. Our first months were definitely challenging because of our differences and, of course, the distance. I honestly can’t believe we’ve made it through a whole year, and I truly hope there will be many more years to come.
+
+I’ve seen the personal growth in both of us, and I can see that we’re doing our best to give the best to each other. I want you to know that your efforts do not go unnoticed, and I deeply appreciate everything you’ve done for me.
+
+I just wish that we continue to have more understanding and patience for each other. Even though we are far apart on our 1st Anniversary, I know for sure that there will be many more anniversaries to celebrate together. Let’s keep being patient, loving, and, most importantly, understanding with one another.
+
+I love you so much.
+Happy 1st Anniversary, Baby! Mwaaaah!!!❤️ 💖<br><br>
+      Always yours,<br>
+      Jeanne
+    </p>
+
+    <h2>No matter the distance, I’ll always make sure you feel my love 🎵</h2>
+    <audio controls>
+      <source src="music.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <div class="surprise-container">
+      <button onclick="showSurprise()">Click for a Surprise 💘</button>
+      <div id="surpriseMessage" class="surprise-message">BEMBANGAN SOON!!!</div>
+    </div>
+  </section>
+
+  <footer>
+    Made with ❤️ by Jeanne
+  </footer>
+
+  <script>
+    // Floating hearts animation
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.textContent = '❤️';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 4 + Math.random() * 3 + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }
+    setInterval(createHeart, 400);
+
+    // Reveal surprise message
+    function showSurprise() {
+      const msg = document.getElementById('surpriseMessage');
+      msg.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
